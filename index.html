@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spolszczenia gier</title>
+  <meta name="description" content="Darmowe, fanowskie spolszczenia gier. Pobierz i zainstaluj w trzech krokach.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://spolszczenia-gier.github.io/">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Spolszczenia gier">
+  <meta property="og:description" content="Darmowe, fanowskie spolszczenia gier.">
+  <meta name="theme-color" content="#0f1114">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121014'/%3E%3Cpath d='M20 5a11 11 0 1 0 7 17A10 10 0 0 1 20 5z' fill='%23e0b25c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+  <a class="skok" href="#gry">Przejdź do listy gier</a>
+  <header class="pasek">
+    <a class="marka" href="#gora">Spolszczenia gier</a>
+    <nav aria-label="Główna">
+      <a href="#gry">Gry</a>
+      <a href="#instalacja">Instalacja</a>
+      <a href="#pytania">Pytania</a>
+    </nav>
+    <a class="kawa" href="#kawa"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v2.5M12.5 3v2.5"/></svg> Postaw kawę</a>
+  </header>
+
+  <main>
+    <div class="wstep" id="gora">
+      <h1>Zagraj po polsku</h1>
+      <p>Darmowe, fanowskie spolszczenia gier. Wybierz grę, pobierz paczkę i zainstaluj ją w trzech krokach.</p>
+      <p class="telefon">Jesteś na telefonie? Instalacja wymaga komputera, więc otwórz tę stronę na nim.</p>
+    </div>
+
+    <section id="gry" aria-label="Gry">
+      <!-- Działa tylko ze skryptem, dlatego domyślnie ukryte. Przyciski tematów skrypt tworzy z bloków „temat”. -->
+      <form id="narzedzia" role="search" hidden>
+        <label for="szukaj">Szukaj gry</label>
+        <input id="szukaj" type="search" placeholder="Tytuł, temat lub tag" autocomplete="off">
+        <div class="tematy" role="group" aria-label="Temat"></div>
+        <p class="wynik" role="status"></p>
+        <button type="button" class="wyczysc" hidden>Pokaż wszystkie gry</button>
+      </form>
+
+      <!-- KATEGORIA zawiera TEMATY, a temat gry. Nowe dodaje się przez skopiowanie całego bloku. -->
+      <div class="kategoria" id="swiat-mroku">
+        <h2>Świat Mroku</h2>
+        <p class="o-kategorii">Gry z uniwersum <i>World of Darkness</i></p>
+
+        <div class="temat" id="wampir">
+        <h3>Wampir: Maskarada</h3>
+        <div class="siatka">
+        <article class="gra" id="night-road" data-repo="spolszczenia-gier/vtm-night-road" data-plik="">
+          <div class="okladka"><img src="obrazki/night-road.svg" alt="" width="1280" height="720"></div>
+          <div class="tresc">
+            <h4><span class="seria">Vampire: The Masquerade<span class="ukryte"> – </span></span>Night Road</h4>
+            <ul class="tagi" role="list" aria-label="Tagi">
+              <li>Fikcja interaktywna</li>
+              <li>Wampiry</li>
+              <li>Z dodatkami</li>
+              <li>Windows</li>
+              <li>Linux</li>
+              <li>Steam Deck</li>
+              <li>macOS</li>
+            </ul>
+            <p>Cała gra i oba dodatki po polsku. Język można przełączać w grze.</p>
+            <a class="pobierz" href="https://github.com/spolszczenia-gier/vtm-night-road/archive/refs/heads/main.zip"><span class="napis">Pobierz spolszczenie</span><span class="ukryte">: Night Road</span></a>
+            <p class="wersja">Paczka ZIP z GitHuba</p>
+            <a class="drugi" href="#instalacja-night-road">Jak zainstalować<span class="ukryte"> Night Road</span></a>
+            <details>
+              <summary>Zakres i wymagania<span class="ukryte">: Night Road</span></summary>
+              <dl><dt>Po polsku</dt><dd>Gra oraz dodatki <i>Usurpers and Outcasts</i> i <i>Secrets and Shadows</i>, menu i osiągnięcia.</dd><dt>Działa na</dt><dd>Windows 10 i 11. Linux, Steam Deck i macOS przez Pythona. Wersja ze Steama.</dd></dl>
+            </details>
+            <p class="linki"><a class="nowosci" href="https://github.com/spolszczenia-gier/vtm-night-road#historia-zmian">Co nowego<span class="ukryte"> – Night Road</span></a> <a href="https://github.com/spolszczenia-gier/vtm-night-road">Kod na GitHubie<span class="ukryte"> – Night Road</span></a></p>
+          </div>
+        </article>
+        <article class="gra" id="coteries" data-repo="spolszczenia-gier/vtm-new-york" data-plik="Coteries-of-New-York">
+          <div class="okladka"><img src="obrazki/coteries.svg" alt="" width="1280" height="720"></div>
+          <div class="tresc">
+            <h4><span class="seria">Vampire: The Masquerade<span class="ukryte"> – </span></span>Coteries of New York</h4>
+            <ul class="tagi" role="list" aria-label="Tagi">
+              <li>Powieść wizualna</li>
+              <li>Wampiry</li>
+              <li>Trylogia New York</li>
+              <li>Windows</li>
+            </ul>
+            <p>Pierwsza część nowojorskiej trylogii studia Draw Distance.</p>
+            <a class="pobierz" href="https://github.com/spolszczenia-gier/vtm-new-york/releases/latest"><span class="napis">Przejdź do pobierania</span><span class="ukryte">: Coteries of New York</span></a>
+            <p class="wersja">Wybierz plik ZIP z nazwą Coteries-of-New-York</p>
+            <a class="drugi" href="#instalacja-trylogia">Jak zainstalować<span class="ukryte"> Coteries of New York</span></a>
+            <details>
+              <summary>Zakres i wymagania<span class="ukryte">: Coteries of New York</span></summary>
+              <dl><dt>Po polsku</dt><dd>Dialogi, interfejs, leksykon i zadania.</dd><dt>Działa na</dt><dd>Windows 10 i 11 (64-bit), wersja ze Steama. GOG jest rozpoznawany, ale nietestowany.</dd></dl>
+            </details>
+            <p class="linki"><a class="nowosci" href="https://github.com/spolszczenia-gier/vtm-new-york/releases">Co nowego<span class="ukryte"> – Coteries of New York</span></a> <a href="https://github.com/spolszczenia-gier/vtm-new-york">Kod na GitHubie<span class="ukryte"> – Coteries of New York</span></a></p>
+          </div>
+        </article>
+        <article class="gra" id="shadows" data-repo="spolszczenia-gier/vtm-new-york" data-plik="Shadows-of-New-York">
+          <div class="okladka"><img src="obrazki/shadows.svg" alt="" width="1280" height="720" loading="lazy"></div>
+          <div class="tresc">
+            <h4><span class="seria">Vampire: The Masquerade<span class="ukryte"> – </span></span>Shadows of New York</h4>
+            <ul class="tagi" role="list" aria-label="Tagi">
+              <li>Powieść wizualna</li>
+              <li>Wampiry</li>
+              <li>Trylogia New York</li>
+              <li>Windows</li>
+            </ul>
+            <p>Gra z nowojorskiej trylogii studia Draw Distance.</p>
+            <a class="pobierz" href="https://github.com/spolszczenia-gier/vtm-new-york/releases/latest"><span class="napis">Przejdź do pobierania</span><span class="ukryte">: Shadows of New York</span></a>
+            <p class="wersja">Wybierz plik ZIP z nazwą Shadows-of-New-York</p>
+            <a class="drugi" href="#instalacja-trylogia">Jak zainstalować<span class="ukryte"> Shadows of New York</span></a>
+            <details>
+              <summary>Zakres i wymagania<span class="ukryte">: Shadows of New York</span></summary>
+              <dl><dt>Po polsku</dt><dd>Dialogi, interfejs, leksykon i zadania.</dd><dt>Działa na</dt><dd>Windows 10 i 11 (64-bit), wersja ze Steama. GOG jest rozpoznawany, ale nietestowany.</dd></dl>
+            </details>
+            <p class="linki"><a class="nowosci" href="https://github.com/spolszczenia-gier/vtm-new-york/releases">Co nowego<span class="ukryte"> – Shadows of New York</span></a> <a href="https://github.com/spolszczenia-gier/vtm-new-york">Kod na GitHubie<span class="ukryte"> – Shadows of New York</span></a></p>
+          </div>
+        </article>
+        <article class="gra" id="reckoning" data-repo="spolszczenia-gier/vtm-new-york" data-plik="Reckoning-of-New-York">
+          <div class="okladka"><img src="obrazki/reckoning.svg" alt="" width="1280" height="720" loading="lazy"></div>
+          <div class="tresc">
+            <h4><span class="seria">Vampire: The Masquerade<span class="ukryte"> – </span></span>Reckoning of New York</h4>
+            <ul class="tagi" role="list" aria-label="Tagi">
+              <li>Powieść wizualna</li>
+              <li>Wampiry</li>
+              <li>Trylogia New York</li>
+              <li>Windows</li>
+            </ul>
+            <p>Gra z nowojorskiej trylogii studia Draw Distance.</p>
+            <a class="pobierz" href="https://github.com/spolszczenia-gier/vtm-new-york/releases/latest"><span class="napis">Przejdź do pobierania</span><span class="ukryte">: Reckoning of New York</span></a>
+            <p class="wersja">Wybierz plik ZIP z nazwą Reckoning-of-New-York</p>
+            <a class="drugi" href="#instalacja-trylogia">Jak zainstalować<span class="ukryte"> Reckoning of New York</span></a>
+            <details>
+              <summary>Zakres i wymagania<span class="ukryte">: Reckoning of New York</span></summary>
+              <dl><dt>Po polsku</dt><dd>Dialogi obu postaci, interfejs, dziennik, kontakty, kompendium i osiągnięcia (99,8% tekstów).</dd><dt>Działa na</dt><dd>Windows 10 i 11 (64-bit), wersja ze Steama. GOG jest rozpoznawany, ale nietestowany.</dd></dl>
+            </details>
+            <p class="linki"><a class="nowosci" href="https://github.com/spolszczenia-gier/vtm-new-york/releases">Co nowego<span class="ukryte"> – Reckoning of New York</span></a> <a href="https://github.com/spolszczenia-gier/vtm-new-york">Kod na GitHubie<span class="ukryte"> – Reckoning of New York</span></a></p>
+          </div>
+        </article>
+        </div>
+        </div>
+
+        <div class="temat" id="wilkolak">
+        <h3>Wilkołak: Apokalipsa</h3>
+        <div class="siatka">
+        <article class="gra" id="werewolf" data-repo="spolszczenia-gier/werewolf-heart-of-the-forest" data-plik="Heart-of-the-Forest">
+          <div class="okladka"><img src="obrazki/werewolf.svg" alt="" width="1280" height="720" loading="lazy"></div>
+          <div class="tresc">
+            <h4><span class="seria">Werewolf: The Apocalypse<span class="ukryte"> – </span></span>Heart of the Forest</h4>
+            <ul class="tagi" role="list" aria-label="Tagi">
+              <li><strong>Wersja testowa</strong></li>
+              <li>Powieść wizualna</li>
+              <li>Wilkołaki</li>
+              <li>Windows</li>
+            </ul>
+            <p>Cała fabuła po polsku, z terminologią polskiego wydania <i>Wilkołaka: Apokalipsy</i>. Wersja testowa — zgłaszaj błędy.</p>
+            <a class="pobierz" href="https://github.com/spolszczenia-gier/werewolf-heart-of-the-forest/releases"><span class="napis">Przejdź do pobierania</span><span class="ukryte">: Heart of the Forest</span></a>
+            <p class="wersja">Wybierz plik ZIP z nazwą Heart-of-the-Forest</p>
+            <a class="drugi" href="#instalacja-trylogia">Jak zainstalować<span class="ukryte"> Heart of the Forest</span></a>
+            <details>
+              <summary>Zakres i wymagania<span class="ukryte">: Heart of the Forest</span></summary>
+              <dl><dt>Po polsku</dt><dd>Wszystkie sceny, wybory, dziennik i zakończenia (11 017 tekstów), interfejs i napisy końcowe. Gra nie ma wyboru języka — po instalacji jest po polsku.</dd><dt>Działa na</dt><dd>Windows 10 i 11 (64-bit), wersja ze Steama.</dd></dl>
+            </details>
+            <p class="linki"><a class="nowosci" href="https://github.com/spolszczenia-gier/werewolf-heart-of-the-forest/releases">Co nowego<span class="ukryte"> – Heart of the Forest</span></a> <a href="https://github.com/spolszczenia-gier/werewolf-heart-of-the-forest">Kod na GitHubie<span class="ukryte"> – Heart of the Forest</span></a></p>
+          </div>
+        </article>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="instalacja" aria-labelledby="h-inst">
+      <h2 id="h-inst">Instalacja</h2>
+      <p>Potrzebujesz legalnej kopii gry. Przed instalacją zamknij grę. Instrukcje różnią się zależnie od gry.</p>
+      <div class="instrukcje">
+      <div class="instrukcja">
+
+      <h3 id="instalacja-trylogia">Trylogia New York i Heart of the Forest</h3>
+      <ol>
+        <li>Pobierz plik ZIP dla swojej gry.</li>
+        <li>Kliknij go prawym przyciskiem, wybierz <b>Wyodrębnij wszystkie…</b> i rozpakuj całość.</li>
+        <li>Uruchom <b>Zainstaluj spolszczenie.exe</b> i poczekaj na napis <b>GOTOWE</b>. Potem w ustawieniach gry wybierz język <b>Polski</b> (w <i>Heart of the Forest</i> nie trzeba — gra od razu jest po polsku).</li>
+      </ol>
+      <p class="uwaga"><b>„System Windows ochronił ten komputer”?</b> To ostrzeżenie dla programów bez płatnego podpisu cyfrowego. Kliknij <b>Więcej informacji</b>, a potem <b>Uruchom mimo to</b>. Sumy SHA-256 paczek są w opisie każdego wydania na GitHubie.</p>
+      <p><b>Odinstalowanie:</b> uruchom <b>Odinstaluj spolszczenie.bat</b> z folderu spolszczenia.</p>
+
+      </div>
+      <div class="instrukcja">
+      <h3 id="instalacja-night-road">Night Road</h3>
+      <ol>
+        <li>Pobierz paczkę ZIP.</li>
+        <li>Rozpakuj ją w dowolnym miejscu.</li>
+        <li>Kliknij dwukrotnie <b>ZAINSTALUJ_SPOLSZCZENIE.bat</b>. Jeśli instalator nie znajdzie gry, przeciągnij jej folder do okna i naciśnij Enter.</li>
+      </ol>
+      <p><b>Linux, Steam Deck, macOS:</b> w rozpakowanym folderze uruchom w terminalu <code>python3 instaluj_spolszczenie.py</code>.</p>
+      <p><b>Odinstalowanie:</b> uruchom <b>PRZYWROC_ORYGINAL.bat</b> (poza Windowsem: <code>python3 instaluj_spolszczenie.py --przywroc</code>) albo w Steamie użyj opcji <b>Sprawdź spójność plików gry</b>.</p>
+      </div>
+      </div>
+    </section>
+
+    <section id="pytania" aria-labelledby="h-faq">
+      <h2 id="h-faq">Częste pytania</h2>
+      <details><summary>Gra po aktualizacji wróciła do angielskiego. Co robić?</summary>
+        <p>Aktualizacja i sprawdzanie spójności plików przywracają oryginał. Uruchom instalator jeszcze raz.</p></details>
+      <details><summary>Jak zaktualizować spolszczenie?</summary>
+        <p>Pobierz nową paczkę, rozpakuj ją i uruchom instalator.</p></details>
+      <details><summary>Reckoning długo się uruchamia za pierwszym razem. Czy to błąd?</summary>
+        <p>Nie. Przy pierwszym starcie po instalacji czarny ekran może trwać do około minuty.</p></details>
+      <details><summary>Gdzie zgłosić błąd?</summary>
+        <p>Na GitHubie (potrzebne konto): <a href="https://github.com/spolszczenia-gier/vtm-new-york/issues/new">trylogia New York</a> albo <a href="https://github.com/spolszczenia-gier/vtm-night-road/issues/new">Night Road</a> albo <a href="https://github.com/spolszczenia-gier/werewolf-heart-of-the-forest/issues/new">Heart of the Forest</a>. Przy kłopotach z instalacją dołącz plik <code>instalator-log.txt</code>.</p></details>
+    </section>
+
+    <section id="kawa" aria-labelledby="h-kawa">
+      <div>
+        <h2 id="h-kawa">Postaw kawę</h2>
+        <p>Spolszczenia są i będą darmowe. Wpłata jest całkowicie dobrowolna i niczego nie odblokowuje.</p>
+      </div>
+      <p id="kawa-wkrotce">Link do wpłat pojawi się wkrótce.</p>
+      <a class="kawa" id="kawa-link" hidden target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v2.5M12.5 3v2.5"/></svg> Postaw kawę<span class="ukryte"> (otwiera się w nowej karcie)</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projekt nieoficjalny i fanowski, niezwiązany z wydawcami ani twórcami gier. Do gry ze spolszczeniem potrzebna jest legalna kopia.</p>
+    <p><i>Vampire: The Masquerade</i>, <i>Werewolf: The Apocalypse</i> i <i>World of Darkness</i> to znaki Paradox Interactive AB. Prawa do poszczególnych gier należą do ich właścicieli (m.in. Draw Distance, Choice of Games, Different Tales).</p>
+    <p>Licencje: <a href="https://github.com/spolszczenia-gier/vtm-new-york/blob/main/LICENSE.md">trylogia New York</a> (kod MIT, tłumaczenie CC BY-NC-SA 4.0), <a href="https://github.com/spolszczenia-gier/vtm-night-road/blob/main/LICENSE">Night Road</a> (MIT), <a href="https://github.com/spolszczenia-gier/werewolf-heart-of-the-forest">Heart of the Forest</a> (tłumaczenie CC BY-NC-SA 4.0), <a href="https://github.com/spolszczenia-gier/instalator">instalator</a> (MIT).</p>
+  </footer>
+  <script src="konfiguracja.js"></script>
+  <script src="skrypt.js"></script>
+</body>
+</html>
