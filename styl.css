@@ -33,7 +33,7 @@ a:hover { color: var(--tekst); }
 
 /* nagłówek */
 .pasek { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 2rem; padding-block: .75rem; }
-.marka { color: var(--tekst); font-weight: 700; text-decoration: none; }
+.marka { color: var(--tekst); font-size: 1.25rem; font-weight: 700; letter-spacing: -.01em; text-decoration: none; }
 .pasek a { display: inline-flex; align-items: center; min-height: 44px; }
 nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-left: auto; }
 nav a { color: var(--cichy); text-decoration: none; }
@@ -73,10 +73,12 @@ dd { margin: 0 0 .5rem; }
 .linki { display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: .875rem; }
 .linki a { color: var(--cichy); display: inline-flex; align-items: center; min-height: 36px; }
 .linki a:hover { color: var(--tekst); }
-.w-przygotowaniu { grid-column: 1 / -1; }
+.siatka > .gra:only-child { grid-column: 1 / -1; }
 @media (min-width: 48rem) {
-  .w-przygotowaniu { flex-direction: row; align-items: center; }
-  .w-przygotowaniu .okladka { flex: 0 0 40%; }
+  .siatka > .gra:only-child { flex-direction: row; }
+  .siatka > .gra:only-child .okladka { flex: 0 0 45%; aspect-ratio: auto; position: relative; }
+  .siatka > .gra:only-child .okladka img { position: absolute; inset: 0; }
+  .siatka > .gra:only-child .tresc { flex: 1; }
 }
 
 /* wyszukiwarka i tematy */
@@ -123,6 +125,7 @@ summary { cursor: pointer; }
 #kawa-wkrotce { color: var(--fokus); }
 .kawa:hover { background: var(--tag); color: var(--fokus); }
 footer { margin-top: 4.5rem; padding-block: 1.5rem 3rem; color: var(--cichy); font-size: .875rem; }
+footer .podpis { color: var(--tekst); font-size: 1rem; }
 footer p { margin-bottom: .75rem; max-width: 52rem; }
 
 @media (max-width: 40rem) { nav { order: 1; width: 100%; } .pasek { column-gap: .75rem; } .pasek .kawa { padding-inline: .75rem; } }

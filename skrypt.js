@@ -1,8 +1,9 @@
 (() => {
   "use strict";
 
-  const adres = ((window.KONFIGURACJA || {}).wsparcie || "").trim();
-  if (adres.startsWith("https://")) {
+  let adres = ((window.KONFIGURACJA || {}).wsparcie || "").trim();
+  if (adres) {
+    if (!adres.startsWith("https://")) adres = "https://" + adres.replace(/^http:\/\//, "");
     const link = document.getElementById("kawa-link");
     link.href = adres;
     link.hidden = false;
@@ -10,17 +11,19 @@
   }
 
   // null = brak danych (błąd sieci, limit, brak wydania); wtedy zostają linki z HTML
-  async function wydanie(repo) {
-    const klucz = "wydanie:" + repo;
+  async function wydanie(sciezka) {
+    const klucz = "wydanie:" + sciezka;
     try {
       const zapis = sessionStorage.getItem(klucz);
       if (zapis) return JSON.parse(zapis);
     } catch { /* pamięć niedostępna */ }
     try {
-      const odp = await fetch(`https://api.github.com/repos/${repo}/releases/latest`,
+      const odp = await fetch(`https://api.github.com/repos/${sciezka}`,
         { headers: { Accept: "application/vnd.github+json" } });
       if (!odp.ok) return null;
-      const d = await odp.json();
+      const json = await odp.json();
+      const d = Array.isArray(json) ? json[0] : json;
+      if (!d) return null;
       const dane = {
         wersja: d.tag_name, data: d.published_at, strona: d.html_url,
         pliki: (d.assets || []).map(a => ({ nazwa: a.name, adres: a.browser_download_url }))
@@ -51,9 +54,10 @@
 
   const zapytania = new Map();
   document.querySelectorAll(".gra[data-repo]").forEach(async gra => {
-    const repo = gra.dataset.repo;
-    if (!zapytania.has(repo)) zapytania.set(repo, wydanie(repo));
-    const dane = await zapytania.get(repo);
+    // „latest” pomija wersje testowe, dlatego przy data-beta bierzemy pierwsze z listy wydań
+    const sciezka = gra.dataset.repo + ("beta" in gra.dataset ? "/releases?per_page=1" : "/releases/latest");
+    if (!zapytania.has(sciezka)) zapytania.set(sciezka, wydanie(sciezka));
+    const dane = await zapytania.get(sciezka);
     if (dane) uzupelnij(gra, dane);
   });
 
